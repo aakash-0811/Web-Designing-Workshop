@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hotel Room Booking</title>
+  <link rel="stylesheet" href="PA2.css">
+</head>
+<body>
+
+  <div class="box">
+    <h1>Hotel Room Booking</h1>
+
+    <form>
+      <fieldset>
+        <legend>Guest Details</legend>
+
+        <div class="row">
+          <div class="col">
+            <label>Full Name</label>
+            <input type="text" value="Akash">
+          </div>
+          <div class="col">
+            <label>Email Address</label>
+            <input type="email" value="a_kaash@gmail.com">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label>PIN Code</label>
+            <input type="text" value="1100" class="wrong">
+            <p class="error">PIN code must have 6 digits</p>
+          </div>
+          <div class="col">
+            <label>Number of Guests</label>
+            <input type="number" value="9" class="wrong">
+            <p class="error">Choose between 1 and 6 guests</p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Stay Details</legend>
+
+        <div class="row">
+          <div class="col">
+            <label>Check-in Date</label>
+            <input type="date" value="2027-03-10">
+          </div>
+          <div class="col">
+            <label>Check-out Date</label>
+            <input type="date" value="2027-03-12">
+          </div>
+        </div>
+
+        <label>Room Type</label>
+        <select>
+          <option>-- Select a room --</option>
+          <option>Standard</option>
+          <option>Deluxe</option>
+          <option>Suite</option>
+        </select>
+      </fieldset>
+
+      <div class="buttons">
+        <button type="submit" class="book">Book Now</button>
+        <button type="reset" class="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

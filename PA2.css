@@ -1,0 +1,83 @@
+body {
+  background-color: #f3f4ea;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-top: 4px solid brown;
+}
+
+h1 {
+  text-align: center;
+  color: brown;
+  font-size: 24px;
+}
+
+fieldset {
+  border: 1px solid lightgray;
+  margin-bottom: 15px;
+}
+
+legend {
+  color: brown;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.col {
+  flex: 1;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input, select {
+  width: 100%;
+  padding: 7px;
+  border: 1px solid green;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.wrong {
+  border-color: red;
+}
+
+.error {
+  color: red;
+  font-size: 11px;
+  margin: 3px 0 0;
+}
+
+.buttons {
+  text-align: center;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.book {
+  background-color: brown;
+  color: white;
+}
+
+.reset {
+  background-color: lightgray;
+}
